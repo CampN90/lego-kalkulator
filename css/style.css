@@ -1,0 +1,174 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    padding-bottom:80px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+
+    background:#FFD500;
+    padding:15px;
+
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    text-decoration:none;
+    color:#000;
+    font-weight:bold;
+}
+
+nav a.active{
+    color:#D01012;
+}
+
+.container{
+    padding:15px;
+}
+
+h1{
+    text-align:center;
+    margin:15px 0;
+}
+
+.card{
+    background:white;
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:15px;
+    box-shadow:0 2px 6px rgba(0,0,0,.1);
+}
+
+label{
+    display:block;
+    margin-top:10px;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+input,select{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.result{
+    display:flex;
+    justify-content:space-between;
+    margin:12px 0;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    background:#D01012;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* Dark Mode */
+
+body.dark-mode {
+    background: #121212;
+    color: #ffffff;
+}
+
+body.dark-mode .card {
+    background: #1e1e1e;
+    color: #ffffff;
+}
+
+body.dark-mode input,
+body.dark-mode select {
+    background: #2a2a2a;
+    color: #ffffff;
+    border: 1px solid #4a4a4a;
+}
+
+body.dark-mode nav {
+    background: #222;
+}
+
+body.dark-mode nav a {
+    color: #ffffff;
+}
+
+body.dark-mode nav a.active {
+    color: #D01012 !important;
+}
+
+body.dark-mode h1 {
+    color: white;
+}
+
+body.dark-mode button {
+    background: #444;
+}
+
+#darkModeToggle {
+    width: auto;
+    padding: 8px 12px;
+    margin: 0;
+    background: #222;
+    border-radius: 8px;
+}
+
+body.dark-mode #darkModeToggle {
+    background: #FFD500;
+    color: #000;
+}
+
+body.dark-mode .result span:last-child{
+    color:#FFD500;
+    font-weight:bold;
+}
+
+.set-card{
+    text-align:center;
+    margin:15px 0;
+}
+
+#setBild{
+    max-width:250px;
+    width:100%;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.3);
+}
+
+#suchHistorie{
+    list-style:none;
+    padding:0;
+}
+
+.history-item{
+
+    padding:10px;
+    margin:5px 0;
+
+    background:#f5f5f5;
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:0.2s;
+}
+
+.history-item:hover{
+
+    background:#FFD500;
+
+}

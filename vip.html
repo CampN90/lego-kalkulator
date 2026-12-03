@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIP Rechner</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Kalkulator</a>
+    <a href="suche.html">Suche</a>
+    <a class="active" href="vip.html">VIP-Rechner</a>
+
+    <button id="darkModeToggle">
+        🌙
+    </button>
+</nav>
+
+<div class="container">
+
+    <h1>VIP Rechner</h1>
+
+    <div class="card">
+
+        <label>Einkaufswert (€)</label>
+
+        <input
+            type="number"
+            id="einkaufswert"
+            step="0.01">
+
+        <br><br>
+
+        <label>
+            <input type="checkbox" id="vipDoppelt">
+            Doppelte VIP Punkte
+        </label>
+
+    </div>
+
+    <div class="card">
+
+        <div class="result">
+            <span>VIP Punkte</span>
+            <span id="punkte">0</span>
+        </div>
+
+        <div class="result">
+            <span>Wert in €</span>
+            <span id="wertEuro">0,00 €</span>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/vip.js"></script>
+<script src="js/theme.js"></script>
+
+<script>
+if("serviceWorker" in navigator){
+
+    navigator.serviceWorker.register("service-worker.js");
+
+}
+</script>
+
+
+</body>
+</html>
